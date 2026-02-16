@@ -4,3 +4,4 @@
 - 2026-02-14: add CI workflow
 - 2026-02-14: configure hardhat network
 - 2026-02-16: document deployment steps
+- 2026-02-16: reduce contract size
