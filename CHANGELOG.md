@@ -7,3 +7,4 @@
 - 2026-02-16: reduce contract size
 - 2026-02-16: fix nonce handling in mint
 - 2026-02-17: update README with setup instructions
+- 2026-02-17: fix mint logic edge case
