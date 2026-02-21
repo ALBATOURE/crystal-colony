@@ -8,3 +8,4 @@
 - 2026-02-16: fix nonce handling in mint
 - 2026-02-17: update README with setup instructions
 - 2026-02-17: fix mint logic edge case
+- 2026-02-21: fix nonce handling in mint
