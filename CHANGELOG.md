@@ -11,3 +11,4 @@
 - 2026-02-21: fix nonce handling in mint
 - 2026-02-21: update README with setup instructions
 - 2026-02-23: bump dependency versions
+- 2026-02-24: add .env.example
